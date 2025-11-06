@@ -1,0 +1,19 @@
+# MCP Python SDK - Official Model Context Protocol library
+mcp>=0.9.0
+
+# XML parsing - lxml for better namespace handling
+lxml>=5.0.0
+
+# Ollama client for local LLM interaction
+ollama>=0.1.0
+
+# Data handling for CSV export (optional but recommended)
+pandas>=2.0.0
+
+# Date parsing utilities
+python-dateutil>=2.8.0
+
+# Configuration management
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+
